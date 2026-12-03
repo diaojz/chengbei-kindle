@@ -3,7 +3,7 @@
 # Author: kindle-daily
 # Icon: /mnt/us/koreader/resources/koreader.png
 # 点一下：联网下载当天的每日简报（已下过就不重复下），然后直接在 KOReader 里打开。
-BASE=https://diaojz.github.io/kindle-daily
+BASE=https://diaojz.github.io/chengbei-kindle
 DIR=/mnt/us/documents/简报
 CA=/mnt/us/koreader/data/ca-bundle.crt
 mkdir -p "$DIR"
