@@ -295,12 +295,14 @@ https://docs.inference.coop/
 https://drawsolve.com/blog/building-with-ai
 https://eieio.games/shellvetica/
 https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
+https://epoch.ai/data-insights/laptop-open-models-eci-gap
 https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/
 https://freenet.org/about/news/freenet-1-0/
 https://fs.blog/knowledge-project-podcast/2026-year-in-review/
 https://fs.blog/knowledge-project-podcast/bing-gordon/
 https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy/
 https://fs.blog/knowledge-project-podcast/ron-johnson/
+https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna
 https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
 https://github.com/AFK-surf/xnulinux
 https://github.com/LEXUGE/robotic
@@ -351,6 +353,7 @@ https://latent.space/p/atlassian/
 https://latent.space/p/databricks-unity-ontology/
 https://latent.space/p/decision-models-security/
 https://latent.space/p/formal-verification/
+https://latent.space/p/goodfire-2/
 https://latent.space/p/greptile/
 https://latent.space/p/harbor/
 https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/
@@ -388,6 +391,8 @@ https://news.ycombinator.com/item?id=51010756
 https://news.ycombinator.com/item?id=51019938
 https://news.ycombinator.com/item?id=51020354
 https://news.ycombinator.com/item?id=51050528
+https://news.ycombinator.com/item?id=51061881
+https://news.ycombinator.com/item?id=51063238
 https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider
 https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones
 https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2
@@ -559,7 +564,9 @@ https://simonwillison.net/2026/Dec/23/boris-cherny/
 https://simonwillison.net/2026/Dec/23/datasette-edit/
 https://simonwillison.net/2026/Dec/24/dbshare-town/
 https://simonwillison.net/2026/Dec/25/building-datasette-plugins/
+https://simonwillison.net/2026/Dec/25/datasette-sparklines/
 https://simonwillison.net/2026/Dec/25/pelican-brass-band/
+https://simonwillison.net/2026/Dec/26/sholto-douglas/
 https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/
 https://simonwillison.net/2026/Dec/3/datasette-graphql/
 https://simonwillison.net/2026/Dec/3/matthew-prince/
@@ -707,6 +714,8 @@ https://sspai.com/post/121293
 https://sspai.com/post/121329
 https://sspai.com/post/121353
 https://sspai.com/post/121384
+https://sspai.com/post/121513
+https://sspai.com/post/121563
 https://sspai.com/post/121577
 https://sspai.com/post/84574
 https://sspai.com/post/84834
@@ -818,6 +827,7 @@ https://www.bbc.com/zhongwen/articles/c620524p924no/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c63rgyl7w73eo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c64gn9jl5lveo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c64gnw4pm4d0o/trad?at_medium=RSS&at_campaign=rss
@@ -841,6 +851,7 @@ https://www.bbc.com/zhongwen/articles/c6qj5772kl0go/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/c6qx5eqgg0rwo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c6rmgvkp322xo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c6vg2vv10kjdo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c6y977q330z3o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c83vgd1l5erlo/trad?at_medium=RSS&at_campaign=rss
@@ -899,6 +910,7 @@ https://www.bbc.com/zhongwen/articles/cmd66vjy7jz7o/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cmd913xnqpjqo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmd998jyeylno/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmdx1dggpe92o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cmdxxzr6z56yo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cme33wpz2v4no/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cme3d27d7lnpo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmewv0vkgwplo/trad?at_medium=RSS&at_campaign=rss
@@ -907,6 +919,7 @@ https://www.bbc.com/zhongwen/articles/cmjwjyw14vyeo/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss
@@ -938,6 +951,7 @@ https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cqkgrrd7lv1po/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqlyjgdrdk4yo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cqn4424dzp1po/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqr7g3dxy3kyo/trad?at_medium=RSS&at_campaign=rss
@@ -995,6 +1009,7 @@ https://www.bbc.com/zhongwen/articles/cx053e8yr348o/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cx62p1z336rjo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cx7vv6djz2y7o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cxzd9y2gre3lo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss
@@ -1065,6 +1080,7 @@ https://www.ftchinese.com/story/40c157e3-cecb-4bb2-8345-6b3591685fdc
 https://www.ftchinese.com/story/41050e97-49d7-4bcd-90f2-2a521dcf0e01
 https://www.ftchinese.com/story/424a7e57-7c79-41f0-8bd7-8a5ce97ddaed
 https://www.ftchinese.com/story/42a09e1f-cf12-4cda-9117-1fbff2041506
+https://www.ftchinese.com/story/430bc216-7dcb-44b7-93f8-f7960de0b2e3
 https://www.ftchinese.com/story/47978dc8-934c-4187-8545-c65ee2732aac
 https://www.ftchinese.com/story/485458fc-8480-4e17-a1f7-587c19d99de2
 https://www.ftchinese.com/story/4b26fcc6-03cc-438d-b6fe-d053ed2a81af
@@ -1108,6 +1124,7 @@ https://www.ftchinese.com/story/907da7ae-617b-45fc-ad68-8e533c670849
 https://www.ftchinese.com/story/9105c0b9-d097-4b46-ba48-ed546e09e1f3
 https://www.ftchinese.com/story/953418c3-f769-4fbd-9ca3-e582d56c7291
 https://www.ftchinese.com/story/98d1bdd8-7a9d-4ac8-b8c0-0726ecc45cba
+https://www.ftchinese.com/story/99635fb4-e60b-44eb-9981-543c65bab1aa
 https://www.ftchinese.com/story/9c0e5fd6-65a8-4de9-b9fb-717c6af208bc
 https://www.ftchinese.com/story/9cbcb970-d826-43aa-b3ca-dea9bc12efb2
 https://www.ftchinese.com/story/9cc0fb5e-5209-4e55-aead-3b2b4e1a08d5
@@ -1137,6 +1154,7 @@ https://www.ftchinese.com/story/c170cab6-320a-44aa-aca5-331ba85530a0
 https://www.ftchinese.com/story/c1bc95af-813a-4417-af2d-bcdf7748df25
 https://www.ftchinese.com/story/c1f4e247-19ef-4d2a-9e7a-9068ecde3e90
 https://www.ftchinese.com/story/c5f6f73e-1963-4ba7-8052-9adcb4fe527c
+https://www.ftchinese.com/story/c68d619b-9efd-4e01-ba74-cdb31c0d4b32
 https://www.ftchinese.com/story/c737dc03-08e9-465d-a2f6-7decf94df07d
 https://www.ftchinese.com/story/c80cfa9a-97f3-4985-bf43-91fb0e3f0de8
 https://www.ftchinese.com/story/c81744bc-15fc-43de-bed9-9b822589c650
@@ -1146,6 +1164,8 @@ https://www.ftchinese.com/story/caa29d83-a469-4bea-804b-96a705faca4d
 https://www.ftchinese.com/story/cae656ee-1f4e-4deb-82cd-4f716c52fdba
 https://www.ftchinese.com/story/cfbf354f-81b3-499f-8b88-02b3d2072ef5
 https://www.ftchinese.com/story/d009f745-497f-4eca-85b3-7326522aa1b9
+https://www.ftchinese.com/story/d2256e84-59b5-431d-89ed-24502e941592
+https://www.ftchinese.com/story/d5de2f82-447d-48d7-aac7-c7755740f5ee
 https://www.ftchinese.com/story/d79af868-69ac-4c0b-b481-4201856a0571
 https://www.ftchinese.com/story/d8147a8d-8d9e-4b45-ab65-d63119d63d78
 https://www.ftchinese.com/story/d8ae4fbd-7915-4e6e-91b6-3187a7f2bd42
@@ -1388,6 +1408,11 @@ https://www.qbitai.com/2026/12/519455.html
 https://www.qbitai.com/2026/12/519467.html
 https://www.qbitai.com/2026/12/519486.html
 https://www.qbitai.com/2026/12/519501.html
+https://www.qbitai.com/2026/12/519541.html
+https://www.qbitai.com/2026/12/519593.html
+https://www.qbitai.com/2026/12/519626.html
+https://www.qbitai.com/2026/12/519644.html
+https://www.qbitai.com/2026/12/519664.html
 https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
 https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
@@ -1405,6 +1430,7 @@ https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-t
 https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
 https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/
 https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/
+https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/
 https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/
 https://www.reddit.com/r/singularity/comments/1y59ef1/rumor_that_openai_or_anthropic_found_a_way_to/
 https://www.science.org/content/blog-post/after-lead-detonation-iowa
