@@ -176,6 +176,7 @@ https://cn.nytimes.com/business/20261223/ai-chips-export-us-china-eu-japan/?utm_
 https://cn.nytimes.com/business/20261223/chip-export-trade-markets-retaliation/?utm_source=RSS
 https://cn.nytimes.com/business/20261224/us-china-trade-truce-extended/?utm_source=RSS
 https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/?utm_source=RSS
+https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/?utm_source=RSS
 https://cn.nytimes.com/china/20261120/china-japan-propaganda-xi-takaichi/?utm_source=RSS
 https://cn.nytimes.com/china/20261123/china-nvidia-spy-chips-state-security/?utm_source=RSS
 https://cn.nytimes.com/china/20261124/china-us-nuclear-ai/?utm_source=RSS
@@ -284,17 +285,23 @@ https://cn.nytimes.com/world/20261217/china-trump-xi-dinner-g20/?utm_source=RSS
 https://cn.nytimes.com/world/20261222/hallett-abend-nyt-china-reporting/?utm_source=RSS
 https://cn.nytimes.com/world/20261223/year-in-pictures/?utm_source=RSS
 https://cn.nytimes.com/world/20261224/venezuela-trump-maduro-rodriguez-oil/?utm_source=RSS
+https://cn.nytimes.com/world/20261228/heres-the-latest/?utm_source=RSS
+https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/?utm_source=RSS
+https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS
+https://cn.nytimes.com/world/20261229/us-cuba-blockade/?utm_source=RSS
 https://commontraces.org/
 https://crypto.news/coinbase-confirms-corporate-funds-theft/
 https://cs.stanford.edu/~knuth/moratorium.html
 https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/
 https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+https://de-claude.net/
 https://deepmind.google/models/gemma/cellgemma/
 https://devnull.land/amd-specific-llama-cpp
 https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793
 https://diseasescuredbyai.com/
 https://docs.inference.coop/
 https://drawsolve.com/blog/building-with-ai
+https://edison-land.github.io/fraude/?lang=en
 https://eieio.games/shellvetica/
 https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing
 https://epoch.ai/data-insights/laptop-open-models-eci-gap
@@ -309,6 +316,7 @@ https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-b
 https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html
 https://github.com/AFK-surf/xnulinux
 https://github.com/LEXUGE/robotic
+https://github.com/LayoutXML/Umber-Finch-check
 https://github.com/McFredward/TableTop-Beamer
 https://github.com/MiniMax-AI/MiniMax-M4
 https://github.com/anthropics/formal-math/tree/main/vp-vnp
@@ -332,6 +340,7 @@ https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved
 https://jetgirl.art/bring-back-netbooks-please/
 https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/
 https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
+https://latent.space/p/ai-media-2026/
 https://latent.space/p/ainews-agent-oversight/
 https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/
 https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/
@@ -370,6 +379,7 @@ https://latent.space/p/openai-agentic-modes/
 https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/
 https://latent.space/p/top-5-ai-dev-trends-2026/
 https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg
+https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/
 https://malspark.com/blog/malicious-gguf-models-hugging-face/
 https://martinfowler.com/articles/data-contracts.html
 https://martinfowler.com/articles/deterministic-simulation-testing.html
@@ -710,6 +720,7 @@ https://sspai.com/post/120850
 https://sspai.com/post/120876
 https://sspai.com/post/120946
 https://sspai.com/post/120954
+https://sspai.com/post/120982
 https://sspai.com/post/120995
 https://sspai.com/post/121024
 https://sspai.com/post/121048
@@ -727,6 +738,8 @@ https://sspai.com/post/121513
 https://sspai.com/post/121563
 https://sspai.com/post/121577
 https://sspai.com/post/121734
+https://sspai.com/post/121804
+https://sspai.com/post/121835
 https://sspai.com/post/84574
 https://sspai.com/post/84834
 https://sspai.com/post/93614
@@ -797,6 +810,7 @@ https://www.astralcodexten.com/p/open-thread-462
 https://www.astralcodexten.com/p/open-thread-463
 https://www.astralcodexten.com/p/open-thread-464
 https://www.astralcodexten.com/p/open-thread-465
+https://www.astralcodexten.com/p/open-thread-466
 https://www.astralcodexten.com/p/paradoxes-of-prescriptivism
 https://www.astralcodexten.com/p/questionable-metaphors
 https://www.astralcodexten.com/p/real-americans-on-ai
@@ -944,12 +958,15 @@ https://www.bbc.com/zhongwen/articles/cmwyyelg0rgzo/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmx29vxzgj25o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cmy00p53r1nko/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmze745xj098o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cq1k9y90we1ro/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cq5yy36x4gr0o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cq622e3yx0yyo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cq62p0n4er0wo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss
@@ -978,6 +995,8 @@ https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cqx2e55k1z8eo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqx2xe7x66n2o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cqy7rg0yyxxko/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cqzjj31p1ylgo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cr15534dyvejo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss
@@ -997,6 +1016,7 @@ https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cv62pjg5d533o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cvwy0jx7nj84o/trad?at_medium=RSS&at_campaign=rss
@@ -1041,6 +1061,7 @@ https://www.dwarkesh.com/p/paul-christiano-2
 https://www.dwarkesh.com/p/rsiobjections
 https://www.dwarkesh.com/p/sergey-levine-2
 https://www.fast.ai/posts/2026-12-09-problem-finding/
+https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer
 https://www.ftchinese.com/story/001111387
 https://www.ftchinese.com/story/001111388
 https://www.ftchinese.com/story/001111389
@@ -1061,6 +1082,7 @@ https://www.ftchinese.com/story/106de7c0-c15f-449d-93be-746124f03a5c
 https://www.ftchinese.com/story/10f8ed69-6826-4c06-9ab9-02740153f644
 https://www.ftchinese.com/story/115e062a-c498-4730-896a-42a37f05d75d
 https://www.ftchinese.com/story/13bb728e-2fc4-4825-ab81-165e1e4d9a99
+https://www.ftchinese.com/story/13fd07fb-5530-4da4-b4cc-6e498cb5b209
 https://www.ftchinese.com/story/143eec37-7b33-465f-82ff-cdf452cd7166
 https://www.ftchinese.com/story/19e4e3bb-1d9c-4e01-9090-19f05a1a8a1d
 https://www.ftchinese.com/story/1b78c21b-fa1c-4d0c-ba29-f1fffa06cdcf
@@ -1077,6 +1099,7 @@ https://www.ftchinese.com/story/243f8e5a-0ad0-460c-bb28-390eb4d2e618
 https://www.ftchinese.com/story/253100b9-4fa2-43d3-974a-ff734825b9c5
 https://www.ftchinese.com/story/261c4116-63c5-44eb-a803-b029dd3566e0
 https://www.ftchinese.com/story/2623230e-d4a2-4512-99c0-b6758320b253
+https://www.ftchinese.com/story/2654c74d-78ed-44da-bf17-ceebd0578c67
 https://www.ftchinese.com/story/272a156c-3238-4917-81cb-9e90eb18b6e8
 https://www.ftchinese.com/story/27cdc818-1bd2-41fe-915e-797bf1700bad
 https://www.ftchinese.com/story/295df206-6b4a-4f86-92c6-049fcd7b352e
@@ -1105,6 +1128,7 @@ https://www.ftchinese.com/story/4b764d87-d6d3-4bba-a6a8-834c6337d093
 https://www.ftchinese.com/story/4d19295d-e2aa-4b5c-850e-af89dc3db6cd
 https://www.ftchinese.com/story/4d4b0808-c604-4c62-8505-7b956c180c1d
 https://www.ftchinese.com/story/4ef1fca0-ec8a-4a1b-8a21-4d97763a34be
+https://www.ftchinese.com/story/4f4ddaee-13a8-4886-a34b-039033b356cf
 https://www.ftchinese.com/story/5052e505-67c6-45e5-985f-ae5578ae6e65
 https://www.ftchinese.com/story/53d61438-f080-4138-b275-37a4e096102f
 https://www.ftchinese.com/story/56375ffa-c244-450b-a0d4-488a4af6ede5
@@ -1136,6 +1160,7 @@ https://www.ftchinese.com/story/8050d0c9-51bb-4d60-b4ec-a2765af9ec13
 https://www.ftchinese.com/story/805c7706-0373-4476-a573-272bd37f4368
 https://www.ftchinese.com/story/844403a4-825f-44b7-a624-9913683085e2
 https://www.ftchinese.com/story/88eeac3b-5d18-4aad-be58-eea33deed3b4
+https://www.ftchinese.com/story/8adc3afc-af97-481a-9c50-ca1c8a52812f
 https://www.ftchinese.com/story/8b6cf444-5dc8-4905-9c0d-28539149732c
 https://www.ftchinese.com/story/8ca90a1e-f406-42c0-aa85-f4001d4d0e38
 https://www.ftchinese.com/story/8de3f889-2c14-4365-8a1a-0fd30857c5a2
@@ -1193,6 +1218,7 @@ https://www.ftchinese.com/story/d99255b6-569c-4c2e-972b-ff507a6b0533
 https://www.ftchinese.com/story/ddd0b310-6ebc-4afa-b25c-e54be7202236
 https://www.ftchinese.com/story/df786819-2c28-4e17-84da-76f9333d72b7
 https://www.ftchinese.com/story/e225fda1-2c4e-4e0b-8c3f-ab5c755960c8
+https://www.ftchinese.com/story/e330572b-d5e5-4686-af87-5cdbefe40104
 https://www.ftchinese.com/story/e485e5be-bdb1-483b-9ff3-c3076caec16f
 https://www.ftchinese.com/story/e6fa0ece-371c-4bff-bbe9-96a38b3f7546
 https://www.ftchinese.com/story/ebab797c-6f22-45d7-83ed-b031f23abdfa
@@ -1247,6 +1273,7 @@ https://www.noahpinion.blog/p/how-to-take-care-of-rabbits
 https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before
 https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform
 https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of
+https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a
 https://www.noahpinion.blog/p/noah-smith-and-arvind-subramanian
 https://www.noahpinion.blog/p/roundup-91-rocketing-into-the-technofuture
 https://www.noahpinion.blog/p/roundup-92-china-india-and-more
@@ -1439,6 +1466,11 @@ https://www.qbitai.com/2026/12/519757.html
 https://www.qbitai.com/2026/12/519770.html
 https://www.qbitai.com/2026/12/519778.html
 https://www.qbitai.com/2026/12/519794.html
+https://www.qbitai.com/2026/12/519889.html
+https://www.qbitai.com/2026/12/519893.html
+https://www.qbitai.com/2026/12/519897.html
+https://www.qbitai.com/2026/12/519915.html
+https://www.qbitai.com/2026/12/519945.html
 https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
 https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
@@ -1540,6 +1572,8 @@ https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-
 https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
 https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
 https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/
+https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/
 https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
 https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts
 https://www.youtube.com/watch?v=1Lka-hNXP74
