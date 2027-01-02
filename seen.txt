@@ -67,12 +67,15 @@ http://www.geekpark.net/news/375287
 http://www.geekpark.net/news/375290
 http://www.geekpark.net/news/375291
 http://www.geekpark.net/news/375295
+http://www.geekpark.net/news/376140
+http://www.geekpark.net/news/376141
 http://www.geekpark.net/news/376172
 http://www.geekpark.net/news/376175
 http://www.geekpark.net/news/376182
 http://www.geekpark.net/news/376183
 http://www.geekpark.net/news/376242
 http://www.geekpark.net/news/376244
+http://www.geekpark.net/news/376246
 http://www.ruanyifeng.com/blog/2026/11/weekly-issue-420.html
 http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html
 http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html
@@ -312,6 +315,7 @@ https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/?utm_source=RSS
 https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/?utm_source=RSS
 https://cn.nytimes.com/world/20261229/us-cuba-blockade/?utm_source=RSS
 https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/?utm_source=RSS
+https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/
 https://commontraces.org/
 https://crypto.news/coinbase-confirms-corporate-funds-theft/
 https://cs.stanford.edu/~knuth/moratorium.html
@@ -375,6 +379,7 @@ https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-hi
 https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
 https://latent.space/p/ainews-claude-opus-sonnet-5-6/
 https://latent.space/p/ainews-gpt-live-1-2/
+https://latent.space/p/ainews-grok-5/
 https://latent.space/p/ainews-inside-the-exploding-coding-data-market/
 https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/
 https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/
@@ -418,6 +423,7 @@ https://martinfowler.com/fragments/2026-12-05.html
 https://martinfowler.com/fragments/2026-12-15.html
 https://martinfowler.com/fragments/2026-12-21.html
 https://math.mit.edu/~drew/erh/
+https://microsoft.github.io/TRELLIS.3/
 https://mistral.ai/news/mistral-5/
 https://mistral.ai/news/mistral-discovery/
 https://mistral.ai/products/vibe/
@@ -437,6 +443,8 @@ https://news.ycombinator.com/item?id=51020354
 https://news.ycombinator.com/item?id=51050528
 https://news.ycombinator.com/item?id=51061881
 https://news.ycombinator.com/item?id=51063238
+https://news.ycombinator.com/item?id=51146328
+https://news.ycombinator.com/item?id=51150413
 https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider
 https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones
 https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech
@@ -681,6 +689,7 @@ https://simonwillison.net/2026/Nov/28/datasette-charts/
 https://simonwillison.net/2026/Nov/29/lennys-podcast/
 https://simonwillison.net/2026/Nov/29/sqlite-utils/
 https://simonwillison.net/2026/Nov/30/week-progress/
+https://simonwillison.net/2027/Jan/1/2026-in-llms/
 https://simonwillison.net/2027/Jan/1/ben-collins/
 https://smallsf.com/
 https://spelunkr.tv
@@ -774,6 +783,7 @@ https://sspai.com/post/121384
 https://sspai.com/post/121442
 https://sspai.com/post/121513
 https://sspai.com/post/121517
+https://sspai.com/post/121562
 https://sspai.com/post/121563
 https://sspai.com/post/121577
 https://sspai.com/post/121734
@@ -784,8 +794,10 @@ https://sspai.com/post/121822
 https://sspai.com/post/121835
 https://sspai.com/post/121840
 https://sspai.com/post/121846
+https://sspai.com/post/121876
 https://sspai.com/post/121914
 https://sspai.com/post/121983
+https://sspai.com/post/122079
 https://sspai.com/post/122084
 https://sspai.com/post/84574
 https://sspai.com/post/84834
@@ -827,6 +839,7 @@ https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/
 https://stratechery.com/2026/widgets-and-workbenches/
 https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/
 https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/
+https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/
 https://therecord.media/british-tax-agency-hacked-and-never-told-victims
 https://tinyapps.org/
 https://tinysfo.com/
@@ -914,6 +927,7 @@ https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/c6799npy208ro/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c69vw1degvg1o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c6ewvjy28d4ro/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c6gmm7lgzjlwo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/c6j9m8d9gmk0o/trad?at_medium=RSS&at_campaign=rss
@@ -960,6 +974,7 @@ https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/ck200jzy0wgno/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/ck20v93q25wdo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/ck4gnjx4xee0o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/ck7v27vn9659o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/ck8771p0lw3yo/trad?at_medium=RSS&at_campaign=rss
@@ -1010,6 +1025,7 @@ https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cmqll6np17zgo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmqx5njlzl55o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmrll8166ez2o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cmvg2vypq11xo/trad?at_medium=RSS&at_campaign=rss
@@ -1076,9 +1092,11 @@ https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/crx20n10j2x3o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/crz99yw1n3weo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/crz9d8gxkdnpo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cv1j69wz2ez6o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cv62pjg5d533o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss
@@ -1093,6 +1111,7 @@ https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campai
 https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss
+https://www.bbc.com/zhongwen/articles/cw8ddgv6dv07o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cw8dv46pv125o/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cwdddyl5nmzeo/trad?at_medium=RSS&at_campaign=rss
 https://www.bbc.com/zhongwen/articles/cwe851kg1kj1o/trad?at_medium=RSS&at_campaign=rss
@@ -1149,6 +1168,7 @@ https://www.ftchinese.com/story/0889b6e2-cce1-489e-9d5f-2c40cb6b7690
 https://www.ftchinese.com/story/099bfe7c-2f1b-4936-94fd-f7dbcd584b5c
 https://www.ftchinese.com/story/106de7c0-c15f-449d-93be-746124f03a5c
 https://www.ftchinese.com/story/10f8ed69-6826-4c06-9ab9-02740153f644
+https://www.ftchinese.com/story/110880e9-65a6-4462-9194-deae2250d000
 https://www.ftchinese.com/story/115e062a-c498-4730-896a-42a37f05d75d
 https://www.ftchinese.com/story/13bb728e-2fc4-4825-ab81-165e1e4d9a99
 https://www.ftchinese.com/story/13fd07fb-5530-4da4-b4cc-6e498cb5b209
@@ -1204,6 +1224,7 @@ https://www.ftchinese.com/story/4d19295d-e2aa-4b5c-850e-af89dc3db6cd
 https://www.ftchinese.com/story/4d4b0808-c604-4c62-8505-7b956c180c1d
 https://www.ftchinese.com/story/4ef1fca0-ec8a-4a1b-8a21-4d97763a34be
 https://www.ftchinese.com/story/4f4ddaee-13a8-4886-a34b-039033b356cf
+https://www.ftchinese.com/story/4f85f455-d0f2-4ae8-a51b-9c9c9efe2cdc
 https://www.ftchinese.com/story/5052e505-67c6-45e5-985f-ae5578ae6e65
 https://www.ftchinese.com/story/52acf433-7545-40cc-af3e-993d3b0761a8
 https://www.ftchinese.com/story/53d61438-f080-4138-b275-37a4e096102f
@@ -1261,6 +1282,7 @@ https://www.ftchinese.com/story/a529c99d-867b-4350-994d-d9329cbb71d5
 https://www.ftchinese.com/story/a5d91378-3de1-4cd5-9f60-4e9e6f17f15d
 https://www.ftchinese.com/story/a68f36d9-7257-477f-8588-63c9054c7144
 https://www.ftchinese.com/story/aa353248-5644-41cc-b8d9-0a8eceb84e71
+https://www.ftchinese.com/story/ab322b4e-2de1-49b8-aae8-1caf62a0b498
 https://www.ftchinese.com/story/abe4c796-2811-4eb5-a083-2b4e6b55860e
 https://www.ftchinese.com/story/ad81ab4f-d64f-44d7-8354-37a98b3a7523
 https://www.ftchinese.com/story/af729c88-1a01-447a-81ff-b004f9ada543
@@ -1356,6 +1378,7 @@ https://www.noahpinion.blog/p/export-controls-can-help-prevent
 https://www.noahpinion.blog/p/how-to-make-thanksgiving-even-better
 https://www.noahpinion.blog/p/how-to-take-care-of-rabbits
 https://www.noahpinion.blog/p/humanity-was-hitting-a-wall-before
+https://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan
 https://www.noahpinion.blog/p/its-now-or-never-for-permitting-reform
 https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of
 https://www.noahpinion.blog/p/let-people-write-with-ai
@@ -1573,6 +1596,11 @@ https://www.qbitai.com/2026/12/520127.html
 https://www.qbitai.com/2026/12/520243.html
 https://www.qbitai.com/2026/12/520260.html
 https://www.qbitai.com/2026/12/520277.html
+https://www.qbitai.com/2026/12/520322.html
+https://www.qbitai.com/2026/12/520348.html
+https://www.qbitai.com/2026/12/520392.html
+https://www.qbitai.com/2026/12/520408.html
+https://www.qbitai.com/2026/12/520409.html
 https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/
 https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/
 https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/
@@ -1682,6 +1710,7 @@ https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neu
 https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
 https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
 https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/
+https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/
 https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394
 https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts
 https://www.youtube.com/watch?v=1Lka-hNXP74
